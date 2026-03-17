@@ -1,0 +1,37 @@
+git init       inicia o git na pasta 
+
+git add .      selciona or arquivos a serem enviado para o repositorio
+
+git config --global user.email "INSIRA SEU EMAIL AQUI"   Idenfica o email da conta
+  
+git config --global user.name "INSIRA O SEU NICK NAME AQUI"   Identifica o usuario da conta
+
+git commit -m " Descreva AQUI O alterou no seu sistema"
+
+git branch -M main Serve para renomear a branch (ramificação) atual do seu repositório para o nome main.
+
+
+git remote add origin https://github.com/AlencarRonaldo/teste-23.git
+Esse comando serve para conectar o seu repositório local (no seu computador) a um repositório remoto na nuvem (no GitHub)
+
+git push -u origin main  Envia os arquivos  para o REPOSITORIO.
+
+
+
+Comandos para resolver erros.
+
+ERRO fatal: remote origin already exists.
+
+Passo 1: Descobrir para onde o "origin" está apontando digitem o comando:
+git remote -v
+
+Opção A (A mais profissional - Atualizar a URL):
+Use o comando set-url para trocar apenas o "número de telefone" (o link) do contato "origin":
+git remote set-url origin https://github.com/AlencarRonaldo/teste-23.git
+
+Opção B (A mais drástica - Apagar e criar de novo):
+Eles deletam o "origin" antigo e depois rodam o comando de adicionar novamente:
+
+git remote remove origin (Exclui a conexão antiga).
+
+git remote add origin https://github.com/AlencarRonaldo/teste-23.git (Cria a nova conexão do zero).
